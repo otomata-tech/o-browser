@@ -30,7 +30,7 @@ async with BrowserClient(record=True) as browser:
 async with BrowserClient(interactive=True) as browser:
     await browser.wait_closed()
 
-# Connect to remote Chrome (e.g. o-browser-full)
+# Connect to a remote Chrome
 # RemoteBrowser auto-creates a session via POST /api/sessions if none active.
 async with RemoteBrowser("http://host:8080", workflow="my-app") as browser:
     await browser.goto("https://example.com")
@@ -75,4 +75,4 @@ site graduates to one):
 
 `o-browser` is the **canonical, kept** browser lib of Otomata, consolidated as the **local-CLI** browser tooling: disco/scraping on your own machine, where a local Chrome (persistent profiles + anti-detection + HAR) is all you need.
 
-**Server-side browser automation in production runs on the hosted [Browserbase](https://www.browserbase.com) substrate** (cf. `oto-backend`) — a real remote Chrome with persistent Contexts and Live View, off-box (anti-OOM). The former self-hosted remote-Chrome service [o-browser-full](https://github.com/otomata-tech/o-browser-full) (VNC + CDP proxy + recording) is **archived/decommissioned**: it overlapped Browserbase entirely and is never needed locally. It stays re-hostable for a sovereign self-hosted setup, which we don't run.
+**Server-side browser automation in production runs on the hosted [Browserbase](https://www.browserbase.com) substrate** (cf. `oto-backend`) — a real remote Chrome with persistent Contexts and Live View, off-box (anti-OOM). The former self-hosted remote-Chrome service o-browser-full (VNC + CDP proxy + recording) is **archived/decommissioned** (private): it overlapped Browserbase entirely and is never needed locally. It stays re-hostable for a sovereign self-hosted setup, which we don't run.
