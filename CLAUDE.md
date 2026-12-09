@@ -64,4 +64,4 @@ TWINE_USERNAME=__token__ TWINE_PASSWORD="$(sops -d --extract '["PYPI_TOKEN"]' ~/
 
 ## Related
 
-- Service Docker distant (VNC + proxy CDP + enregistrement) : `otomata-tech/o-browser-full`, voir son CLAUDE.md.
+- Service Docker distant (VNC + proxy CDP + enregistrement) : `o-browser-full`, archivé et privé ; la production passe par Browserbase.
